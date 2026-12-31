@@ -6,7 +6,7 @@ A PySpark stream processing system to monitor pollution levels across distribute
 
 ## Video Explainer
 
-[![Watch the NoDust explainer (1:46)](./material/nodust-explainer-preview.png)](./material/nodust-explainer-white.mp4)
+https://github.com/user-attachments/assets/b1c20f91-81d3-48ab-8ca7-8adc9116686d
 
 See how NoDust alerts teams to high dust levels and forecasts spikes an hour ahead. Sprinkler activation and site manager notifications are examples of possible integrations.
 
