@@ -4,10 +4,17 @@ A PySpark stream processing system to monitor pollution levels across distribute
 
 > **Status:** This project currently relies on **simulated sensor data**. A built-in sensor simulator generates realistic pollution telemetry (including spikes, sustain, and decay phases) so the full pipeline can be developed and tested end-to-end without physical hardware.
 
+## Video Explainer
+
+[![Watch the NoDust explainer (1:46)](./material/nodust-explainer-preview.png)](./material/nodust-explainer-white.mp4)
+
+See how NoDust alerts teams to high dust levels and forecasts spikes an hour ahead. Sprinkler activation and site manager notifications are examples of possible integrations.
+
 ---
 
 ## Table of Contents
 
+- [Video Explainer](#video-explainer)
 - [Overview](#overview)
 - [Features](#features)
 - [Architecture](#architecture)
